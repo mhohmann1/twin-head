@@ -62,14 +62,6 @@ python examples/plot.py runs/twin-1/bridges.npz runs/twin-1/bridges.png
 
 Generated geometry and predicted performance are research outputs. The model does not verify structural safety.
 
-## Reproduce the experiments
-
-- [Data, units, sampling and reference checksums](data/README.md)
-- [Training protocol, CVAE and transfer baselines, OOD splits and ablations](docs/experiments.md)
-- [Reconstruction metrics and independent evaluation of generated spans](docs/experiments.md#evaluate-generation)
-
-Run `python -m unittest discover -s tests -v` for the CPU tests. They cover the data generator, split membership, loss gradients, model variants, checkpoint loading and inference.
-
 ## Citation and license
 
 Please cite the [conference paper](https://doi.org/10.1109/CAI68641.2026.11536440) when using the code or datasets. Machine-readable citation details are in [CITATION.cff](CITATION.cff). The code is distributed under the [MIT license](LICENSE).
