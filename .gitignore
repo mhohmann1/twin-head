@@ -1,0 +1,24 @@
+# Python and development tools
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+.idea/
+.vscode/
+.DS_Store
+tests/
+
+# Only the dataset parameters belong in Git.
+/data/*
+!/data/parameters/
+!/data/README.md
+/runs/
+*.npz
+*.pt
+*.pth
+*.tar
+*.ply
