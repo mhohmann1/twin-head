@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or the datasets, please cite the conference paper."
+title: "Twin-Head-CVAE"
+type: software
+authors: &authors
+  - family-names: Hohmann
+    given-names: Michael
+  - family-names: Diasso
+    given-names: Abdou
+  - family-names: Windmann
+    given-names: Alexander
+  - family-names: Weber
+    given-names: Wolfgang
+  - family-names: Niggemann
+    given-names: Oliver
+preferred-citation:
+  type: conference-paper
+  authors: *authors
+  title: "Performance-Based 3D Object Generation for Engineering under Limited Data"
+  conference:
+    name: "2026 IEEE Conference on Artificial Intelligence (CAI)"
+    city: Granada
+    country: ES
+  year: 2026
+  start: 654
+  end: 659
+  doi: "10.1109/CAI68641.2026.11536440"
